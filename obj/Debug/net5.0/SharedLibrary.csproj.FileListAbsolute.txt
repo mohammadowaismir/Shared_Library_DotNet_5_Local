@@ -1,0 +1,11 @@
+D:\LocalRepositoryy\Patternsbay\src\SharedLibrary\bin\Debug\net5.0\SharedLibrary.deps.json
+D:\LocalRepositoryy\Patternsbay\src\SharedLibrary\bin\Debug\net5.0\SharedLibrary.dll
+D:\LocalRepositoryy\Patternsbay\src\SharedLibrary\bin\Debug\net5.0\ref\SharedLibrary.dll
+D:\LocalRepositoryy\Patternsbay\src\SharedLibrary\bin\Debug\net5.0\SharedLibrary.pdb
+D:\LocalRepositoryy\Patternsbay\src\SharedLibrary\obj\Debug\net5.0\SharedLibrary.GeneratedMSBuildEditorConfig.editorconfig
+D:\LocalRepositoryy\Patternsbay\src\SharedLibrary\obj\Debug\net5.0\SharedLibrary.AssemblyInfoInputs.cache
+D:\LocalRepositoryy\Patternsbay\src\SharedLibrary\obj\Debug\net5.0\SharedLibrary.AssemblyInfo.cs
+D:\LocalRepositoryy\Patternsbay\src\SharedLibrary\obj\Debug\net5.0\SharedLibrary.csproj.CoreCompileInputs.cache
+D:\LocalRepositoryy\Patternsbay\src\SharedLibrary\obj\Debug\net5.0\SharedLibrary.dll
+D:\LocalRepositoryy\Patternsbay\src\SharedLibrary\obj\Debug\net5.0\ref\SharedLibrary.dll
+D:\LocalRepositoryy\Patternsbay\src\SharedLibrary\obj\Debug\net5.0\SharedLibrary.pdb

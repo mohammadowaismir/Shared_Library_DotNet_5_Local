@@ -1,0 +1,4 @@
+D:\LocalRepositoryy\SharedLibrary\obj\Debug\netcoreapp2.1\SharedLibrary.csprojAssemblyReference.cache
+D:\LocalRepositoryy\SharedLibrary\obj\Debug\netcoreapp2.1\SharedLibrary.AssemblyInfoInputs.cache
+D:\LocalRepositoryy\SharedLibrary\obj\Debug\netcoreapp2.1\SharedLibrary.AssemblyInfo.cs
+D:\LocalRepositoryy\SharedLibrary\obj\Debug\netcoreapp2.1\SharedLibrary.csproj.CoreCompileInputs.cache
